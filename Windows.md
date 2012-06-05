@@ -1,3 +1,5 @@
+There are some small obstacles in the way of running `punch` on windows, here is some basic instructions on how to get it working.
+
 ## Instructions, local install
 1. Install [GIT for windows](http://code.google.com/p/msysgit/downloads/list?q=full+installer+official+git).
 If you select the option **Run Git and included Unix tools from the Windows Command Prompt** you will be able to run `punch` from `cmd`, but it may not be worth the mess. Any of the options will do for this guide.
