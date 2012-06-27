@@ -9,6 +9,7 @@ This wiki is treated as the official documentation for [Punch](http://laktek.git
 
 ## Life Cycle 
 * Create a new site structure
+* [[Configuration options]]
 * Prepare the templates
 * Organize content
 * Preview changes 
