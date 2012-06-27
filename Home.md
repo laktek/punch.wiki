@@ -4,7 +4,7 @@ This wiki is treated as the official documentation for [Punch](http://laktek.git
 
 ## Getting Started
 * Installation
-	* [Installing on Windows | On Windows]
+	* [[Installing on Windows | On Windows]]
 * Quick Tutorial
 
 ## Life Cycle 
@@ -21,6 +21,7 @@ This wiki is treated as the official documentation for [Punch](http://laktek.git
 * Report issues and suggestions
 * Bug fixes and developing new features
 * Improve the main site
+* Contribute to wiki
 
 ## Out in the Wild 
 * Sites using Punch
