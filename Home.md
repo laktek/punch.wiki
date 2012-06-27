@@ -14,6 +14,9 @@ This wiki is treated as the official documentation for [Punch](http://laktek.git
 * Organize content
 * Preview changes 
 * Publish the site
+	* S3
+	* SFTP
+	* Git
 
 ## How To's 
 * [[Use Punch for client-side rendering]]

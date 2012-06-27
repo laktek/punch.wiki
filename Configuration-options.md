@@ -1,5 +1,3 @@
-**Configuration options**
-
 ```json
 {
 	"template_dir": "templates",      // directory to look for templates
