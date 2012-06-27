@@ -1,5 +1,5 @@
 Sites, presenations and other material created with Punch.
 
-[[Punch's site | http://laktek.github.com/punch]]
-[[CurdBee | http://curdbee.com]]
-[[A presentation about Punch | http://laktek.com/presentations/punch/slides.html]]
+* [[Punch's site | http://laktek.github.com/punch]]
+* [[CurdBee | http://curdbee.com]]
+* [[A presentation about Punch | http://laktek.com/presentations/punch/slides.html]]
