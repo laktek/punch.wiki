@@ -5,15 +5,15 @@ This wiki is treated as the official documentation for [Punch](http://laktek.git
 ## Getting Started
 * [[Installation]]
 	* [[On Windows | Installing on Windows]]
-* Quick Tutorial
+* [[Quick tutorial]]
 
 ## Life Cycle 
 * [[Create a new site]]
 * [[Configuration options]]
-* Prepare the templates
-* Organize content
-* Preview changes 
-* Publish the site
+* [[Create templates]]
+* [[Prepare content]]
+* [[Preview changes]]
+* [[Publish the site]]
 
 ## How To's 
 * [[Use Punch for client-side rendering]]
