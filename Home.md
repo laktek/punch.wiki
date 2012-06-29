@@ -8,15 +8,12 @@ This wiki is treated as the official documentation for [Punch](http://laktek.git
 * Quick Tutorial
 
 ## Life Cycle 
-* Create a new site structure
+* [[Create a new site]]
 * [[Configuration options]]
 * Prepare the templates
 * Organize content
 * Preview changes 
 * Publish the site
-	* S3
-	* SFTP
-	* Git
 
 ## How To's 
 * [[Use Punch for client-side rendering]]
