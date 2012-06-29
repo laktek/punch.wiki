@@ -4,7 +4,6 @@ This wiki servers as the official documentation for [Punch](http://laktek.github
 
 ## Getting Started
 * [[Installation]]
-	* [[On Windows | Installing on Windows]]
 * [[Quick tutorial]]
 
 ## Life Cycle 
