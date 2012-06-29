@@ -35,7 +35,7 @@ Following is a sample `mustache` template.
 Let's try to understand the directives used in it.
 
 * `{{title}}` is a variable, Punch will look for its value in the corresponding content file. By default, variables are HTML escaped. If you want to use unescaped values, use the 3-curly brace surrounding (eg. `{{{overview}}}`).
-* `{{#team}...{{/team}} is a block. It can correspond to either a boolean, an array or an object. You can also specify a alternate block `{{^team}...{{/team}}` to render when content is empty or falsy.
+* `{{#team}...{{/team}}` is a block. It can correspond to either a boolean, an array or an object. You can also specify a alternate block `{{^team}...{{/team}}` to render when content is empty or falsy.
 
 ### Partial Templates
 

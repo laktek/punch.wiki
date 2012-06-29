@@ -4,9 +4,9 @@ You can start the Punch server by running `punch s` in the top-most directory of
 
 ### Command Options 
 
-You can start the Punch server in a different port other than 9009, by issuing the command `punch s 3000`. In this case, server will start on port 3000.
+* You can start the Punch server in a different port other than 9009, by issuing the command `punch s 3000`. In this case, server will start on port 3000.
 
-Also, it is possible to specify the configuration file, server should use. 
+* Also, it is possible to provide a configuration file when starting the server, like this:
 
 `punch s new_config.json`
 
