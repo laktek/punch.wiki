@@ -13,27 +13,27 @@ Here's a step by step guide on how to create a simple HTML site using Punch.
 * Here's how our `about.mustache` template will look like.
 
 ```mustache
-	<!doctype html>
+<!doctype html>
 
-	<head>
-	<meta charset="utf-8">
+<head>
+<meta charset="utf-8">
 
-	<title>{{title}}</title>
-	</head>
+<title>{{title}}</title>
+</head>
 
-	<body>
+<body>
 
-		<h1>{{title}}</h1>
+	<h1>{{title}}</h1>
 
-	 <p>{{{overview}}}</p> 
-		
-		<ul>
-			{{#team}}
-				<li><strong>{{name}}</strong> - {{bio}}</li>
-			{{/team}}
-		</ul>
-	</body>
-	</html>
+ <p>{{{overview}}}</p> 
+	
+	<ul>
+		{{#team}}
+			<li><strong>{{name}}</strong> - {{bio}}</li>
+		{{/team}}
+	</ul>
+</body>
+</html>
 ```
 
 * Now inside `contents` directory let's create a file called `about.json` to hold the corresponding content.
@@ -41,25 +41,25 @@ Here's a step by step guide on how to create a simple HTML site using Punch.
 * We'll add the following content in `about.json`.
   
 ```json
-	{
-		"title": "About Us",
-		"team": [
-			{
-				"name": "Pointy-Haired Boss",
-				"bio": "Incompetent Manager"
-			},
+{
+	"title": "About Us",
+	"team": [
+		{
+			"name": "Pointy-Haired Boss",
+			"bio": "Incompetent Manager"
+		},
 
-			{
-				"name": "Wally",
-				"bio": "Senior Engineer"
-			},
+		{
+			"name": "Wally",
+			"bio": "Senior Engineer"
+		},
 
-			{
-				"name": "Dilbert",
-				"bio": "Engineer"
-			}
-		]
-	}
+		{
+			"name": "Dilbert",
+			"bio": "Engineer"
+		}
+	]
+}
 ```
 
 * We also have a lengthy company overview written in markdwon format. Instead of adding it to the `about.json` file, we'll be keeping it seperately. For that we create a new directory named `about` inside the `contents` directory and save the markdown file there as `overview.markdown`.
