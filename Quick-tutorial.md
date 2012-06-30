@@ -29,12 +29,12 @@ Site we are creating is a tribute for [Lonesome George](http://en.wikipedia.org/
 
 * In the `index.json`, lets add the title and path for profile picture:
 
-```json
-{
-	"title": "Lonesome George",
-	"profile_pic": "img/profile_pic.png"
-}
-```
+	```json
+	{
+		"title": "Lonesome George",
+		"profile_pic": "img/profile_pic.png"
+	}
+	```
 
 * We also, need to give a value for `shortbio`. Unlike the previous values, this would be a paragraph and needs to be formatted. So rather than defining it as a JSON value, I prefer to format it using [Markdown](http://daringfireball.net/projects/markdown/).
 
@@ -42,9 +42,9 @@ Site we are creating is a tribute for [Lonesome George](http://en.wikipedia.org/
 
 	So we are can create a directory named `index`. and inside it creating a file called `shortbio.markdown`. The following content will go in `shortbio.markdown`:
 
-```markdown
-The **last known individual** of the subspecies was a male named _Lonesome George_, who died on 24 June 2012. In his last years, he was known as the [rarest creature](http://en.wikipedia.org/wiki/Rare_species) in the world. George served as a potent symbol for conservation efforts in the Galápagos and internationally.
-```
+	```markdown
+	The **last known individual** of the subspecies was a male named _Lonesome George_, who died on 24 June 2012. In his last years, he was known as the [rarest creature](http://en.wikipedia.org/wiki/Rare_species) in the world. George served as a potent symbol for conservation efforts in the Galápagos and internationally.
+	```
 
 * Let's preview what we did so far in the browser. For that, we need to start Punch's development server by running `punch s`. This will create a new server on port 9009.
 
@@ -60,17 +60,17 @@ The **last known individual** of the subspecies was a male named _Lonesome Georg
 
 	Add those credentials in the `config.json` file, under `publish`:
 
-```json
-"publish"       : {
+	```json
+	"publish"       : {
 
-	"s3" 					: {
-		"key"       : "auth-key"
-	, "secret"    : "secret"
-	, "bucket"    : "bucket-name"
-	},
+		"s3" 					: {
+			"key"       : "auth-key"
+		, "secret"    : "secret"
+		, "bucket"    : "bucket-name"
+		},
 
-}
-```
+	}
+	```
 	Then, run `punch p` to publish the generated site to S3.
 
 * Viola! Now the site is live!
