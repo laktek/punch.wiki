@@ -63,11 +63,11 @@ Site we are creating is a tribute for [Lonesome George](http://en.wikipedia.org/
 	```json
 	"publish"       : {
 
-		"s3" 					: {
-			"key"       : "auth-key"
-		, "secret"    : "secret"
-		, "bucket"    : "bucket-name"
-		},
+	"s3" 	      : {
+	  "key"       : "auth-key"
+	, "secret"    : "secret"
+	, "bucket"    : "bucket-name"
+	},
 
 	}
 	```
