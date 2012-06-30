@@ -63,8 +63,8 @@ The **last known individual** of the subspecies was a male named _Lonesome Georg
 ```json
 "publish"       : {
 
-	"s3" 					: {
-		"key"       : "auth-key"
+	"s3" 	      : {
+	  "key"       : "auth-key"
 	, "secret"    : "secret"
 	, "bucket"    : "bucket-name"
 	},
