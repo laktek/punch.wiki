@@ -17,7 +17,7 @@ This wiki servers as the official documentation for [Punch](http://laktek.github
 ## How To's 
 * [[Use Punch for client-side rendering]]
 
-## Contributing to Punch
+## Get Involved 
 * [[Report issues]]
 * [[Bug fixes and developing new features]]
 * [[Improve the homepage]]
