@@ -1,4 +1,6 @@
-This tutorial will show you how to create a simple HTML site with Punch, preview it and then publish it to the web. 
+This tutorial will show how to create a simple HTML site with Punch, preview it and then publish it to the web. 
+
+<iframe src=\"http://player.vimeo.com/video/44990180?color=e13738\" width=\"704\" height=\"396\" frameborder=\"0\" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
 
 Site we are creating is a tribute for [Lonesome George](http://en.wikipedia.org/wiki/Chelonoidis_nigra_abingdonii).
 
