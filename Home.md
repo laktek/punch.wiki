@@ -1,6 +1,6 @@
 # Welcome to Punch Wiki 
 
-This wiki servers as the official documentation for [Punch](http://laktek.github.com/punch). Please feel free to contribute. 
+This wiki servers as the official guide for [Punch](http://laktek.github.com/punch). Please feel free to contribute. 
 
 ## Getting Started
 * [[Installation]]
