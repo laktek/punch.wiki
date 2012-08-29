@@ -40,7 +40,7 @@ This is the main guide for [Punch](http://laktek.github.com/punch). Please feel 
 * [[Other ways to get involved]]
 
 ## Extra 
-* [[Samples]]
+* [[Examples]]
 * [[Sites using Punch]]
 * [[Blog posts about Punch]]
 

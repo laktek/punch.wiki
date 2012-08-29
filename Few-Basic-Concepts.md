@@ -1,3 +1,4 @@
+
 ### Organization of a Project 
 
 Here's how files in a typical Punch project would be organized:
@@ -27,7 +28,7 @@ Configurations can be either defined in a single `config.json` file or broken in
 
 ### Punch is a command-line tool
 
-If you are coming from a traditional CMS background, you might expect to have GUI to interact with Punch. There's a possibility of introducing such a feature in future, but for now you have to use Punch from the terminal (or command-prompt). 
+If you are coming from a traditional CMS background, you might expect to have a GUI to interact with Punch. While there's a possibility of introducing GUI in future, but for now Punch is only accessible from the terminal (or command-prompt). 
 
 If you have already [[installed Punch|Installation]], open your terminal and enter `punch`. You will see a list of commands along with a short description of wheat they do. 
 
