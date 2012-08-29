@@ -93,9 +93,9 @@ Let's try to understand this from an example:
 	}
 ```
 
-The above configuration will override project's default "template_dir" with the given template path. But the definition of the text parser will only extend the existing parsers. That means now you can use both Markdown and Text parser on your projects.
+The above configuration will override project's default "template_dir" with the given template path. But the definition of parsers will extend the list of existing parsers with the new one. It means now the project have both Markdown and Text parsers.
 
-If you want to force Punch to use only the parser you defined, not the default Markdown parser, you can append the term `Override` to the property name. 
+If you want to force Punch to override the default value, you have to append the term `Override` to the property name.
 
 ```javascript
 	{
@@ -106,6 +106,9 @@ If you want to force Punch to use only the parser you defined, not the default M
 		}
 	}
 ```
+This will override the default parsers list with the one you defined, making Text, the only available parser.
+
+
 ### What each configuration option means 
 
 **template_dir** - Path of the template directory (default: `templates`)
