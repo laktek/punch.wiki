@@ -1,7 +1,7 @@
 
 ### Organization of a Project 
 
-Here's how files in a typical Punch project would be organized:
+This is how the file structure of a typical Punch project would be look like:
 	
 	.
 	| -- config
@@ -20,7 +20,7 @@ Here's how files in a typical Punch project would be organized:
 	|    |    | -- logo.jpg
 	| -- custom_helper.js
 
-You have to place the layouts, partials and static assets used for your site in the `templates` directory. Please read the section [[Site Structure]] to learn how to organize these files within the `templates` directory.
+You have to place the layouts, partials and static assets used for your site in the `templates` directory. Please read the section [[Site Structure]] and [[Create Templates]] to learn how to organize these files within the `templates` directory.
 
 `Contents` directory is where you put the content files. [[Add Contents]] section will explain how you should define and organize site's contents. 
 
