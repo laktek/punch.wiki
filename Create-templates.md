@@ -6,7 +6,7 @@ The `templates` directory holds the structure of your site. Punch will iterate o
 
 Following is a sample `mustache` template.
 
-```mustache
+```html
 	<!doctype html>
 
 	<head>
@@ -19,7 +19,7 @@ Following is a sample `mustache` template.
 
 		<h1>{{title}}</h1>
 
-	 <p>{{{overview}}}</p> 
+		<p>{{{overview}}}</p> 
 		
 		<ul>
 			{{#team}}

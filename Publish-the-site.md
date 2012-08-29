@@ -11,8 +11,8 @@ Then, add those details in your site's `config.json`.
 ```json
 "publish"       : {
 
-	"s3" 					: {
-		"key"       : "auth-key"
+	"s3" 	      : {
+          "key"       : "auth-key"
 	, "secret"    : "secret"
 	, "bucket"    : "bucket-name"
 	},
@@ -35,12 +35,12 @@ You can also publish to any remote host that has `SFTP` support. Make sure you c
 ```json
 "publish"       : {
 
-	"sftp" 				: {
-		"host" 			: "localhost"
-	,	"username"	: "user"
-	, "port"      : "22"
-	, "private_key": "~/.ssh/id_rsa"
-	, "upload_path": "/home/user/public_html/mysite"
+	"sftp" 		: {
+	  "host" 	: "localhost"
+	, "username"	: "user"
+	, "port"        : "22"
+	, "private_key" : "~/.ssh/id_rsa"
+	, "upload_path" : "/home/user/public_html/mysite"
 	}
 
 }
