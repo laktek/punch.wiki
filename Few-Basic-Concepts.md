@@ -1,44 +1,34 @@
-### Contents and Templates
+### Organization of a Project 
 
-Contents are the information you want to communicate to the user.
-With Templates we define the best way to represent the contents to user.
-
-Punch maintains a clear seperation between contents and templates. Most CMS and static-site generators fails at this dist
-* Only designers should touch the templates.
-* Contents no longer means one big block of HTML.
-
-### Static vs Dynamic Sites
-
-### How to organize files?
-
-Unlike other web frameworks, Punch doesn't enforce a rigid file structure to follow. Basically, Punch expects your project to have 2 directories to store the templates and contents. Configurations can be defined in a single `config.json` file or can be defined in multiple files stored in `config` directory. Your site's structure will be defined in the way you organize your templates and contents. Check the section [[Site Structure]].
-
-Here's how a typical Punch project would be organized.
+Here's how files in a typical Punch project would be organized:
 	
 	.
 	| -- config
 	|		 | -- general.json
 	|		 | -- plugins.json
 	|		 | -- bundles.json
-	| -- templates
-	|		 | -- _layout.mustache
-	|    | -- index.mustache
-	|    | -- assets
-	|    |    | -- js
 	| -- contents
 	|    | -- about.json
 	|    | -- _about
 	|    |    | -- history.markdown
 	|    | -- services.json 
+	| -- templates
+	|		 | -- _layout.mustache
+	|    | -- index.mustache
+	|    | -- assets
+	|    |    | -- logo.jpg
 	| -- custom_helper.js
-			
+
+You have to place the layouts, partials and static assets used for your site in the `templates` directory. Please read the section [[Site Structure]] to learn how to organize these files within the `templates` directory.
+
+`Contents` directory is where you put the content files. [[Add Contents]] section will explain how you should define and organize site's contents. 
+
+Configurations can be either defined in a single `config.json` file or broken into multiple files by sections and stored in a directory named `config`. 
+
 ### Punch is a command-line tool
 
-Punch currently doesn't have a visual interface.
+If you are coming from a traditional CMS background, you might expect to have GUI to interact with Punch. There's a possibility of introducing such a feature in future, but for now you have to use Punch from the terminal (or command-prompt). 
 
-You will have to use the terminal (or command prompt) to get things done with Punch. If you have already [[installed Punch|Installation]], open your terminal and enter `punch`. This will show a list of commands available in punch. 
+If you have already [[installed Punch|Installation]], open your terminal and enter `punch`. You will see a list of commands along with a short description of wheat they do. 
 
-These commands should be very easy to remember and comes with shortcuts to save your keystrokes (eg. `punch s` to start sever and `punch p` to publish changes).
-
-
-
+These couple of commands should be very easy to remember and by using the shortcodes you can reduce the number of keystrokes (eg. `punch s` to start sever and `punch p` to publish changes).

@@ -4,8 +4,8 @@ This is the main guide for [Punch](http://laktek.github.com/punch). Please feel 
 
 ## Getting Started
 * [[Installation]]
-* [[Few Basic Concepts]]
 * [[Quick Tutorial]]
+* [[Few Basic Concepts]]
 
 ## Workflow 
 * [[Create a New Project]]
