@@ -63,7 +63,7 @@ Here is the default configuration used by Punch. You can extend or override any 
 			},
 
 			"generator_hooks": {
-				"console_hook": path.join(__dirname, "generator_hooks/console_output.js"),
+				"console_hook": path.join(__dirname, "generator_hooks/console_output.js")
 			}
 		},
 
@@ -71,7 +71,7 @@ Here is the default configuration used by Punch. You can extend or override any 
 			"port": 9009,
 			"cache": {
 				"max_age": 0,
-				"public": true
+				"directives": [ "public" ] 
 			}
 		}
 
@@ -109,22 +109,31 @@ If you want to force Punch to use only the parser you defined, not the default M
 ### What each configuration option means 
 
 **template_dir** - Path of the template directory (default: `templates`)
+
 **content_dir** - Path of the contents directory (default: `contents`)
+
 **output_dir** - Path of the output directory, where rendered files will be stored. (default: `public`) 
 
 **shared_content** - Name of the file or extended directory where shared content is stored. (default: `shared`) 
 
 **asset_bundling**
+
 	**skip_hosts** - Hosts to exempt from asset bundling. Usualy these are the localhosts. (default: ["localhost", "127.0.0.1", ".local"])
+
 	**fingerprint** - When set to true, a timestamp based fingerprint will be appended to bundle file's name. Useful for easy cache busting in CDN based setups (default: false)
+
 
 **bundles** - Specify available asset bundles. Check the section [[Minfify-and-Bundle-Assets]] for more details.
 
 **generator**
+
 	**blank** - When set to true, site generator will remove any existing files and start generation from a blank state. (default: false)
+
 	**skip_paths** - Specify paths to skip from generating as an array. Path values can contain regular expressions (eg. "/assets/less*") 
 
+
 **publish**
+
 	**generate** - When set to true, site will be generated before publishing. (default: true)
 
 **plugins** - All plugin paths should be valid node.js require paths. Start a paths name with ("./") to specify the path relative to the current project path.
@@ -132,7 +141,11 @@ If you want to force Punch to use only the parser you defined, not the default M
 Refer relavant sections under [[Punch Object Model|How Punch Works]] to learn how to write a plugin to override or extend the default behaviour.
 
 **server**
+
 	**port** - Port to listen for requests (default: 9009)
+
 	**cache** 
+
 		**max_age** - Maximum time to cache a request (in seconds) (default: 0),
+
 		**directives** - Cache control directives to set (default: ["public"], available: ["public", "private", "no-cache", "no-store", "no-transform", "must-revalidate", "proxy-revalidate"]) 

@@ -9,6 +9,7 @@ You can also specify a boilerplate to use when creating the site. When a boilerp
 
 ```bash
  punch setup mysite -t ~/resources/boilerplates/backfist 
+```
 
 This will create a new site using the boilerplate at `~/resources/boilerplates/backfist`.
 
