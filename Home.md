@@ -15,5 +15,5 @@ This is the main guide for [Punch](http://laktek.github.com/punch). Please feel 
 * [[Examples]]
 * [[Sites using Punch]]
 * [[Blog posts about Punch]]
+* [[How to get involved]]
 * [[Contribution Guidelines]]
-* [[Other ways to get involved]]
