@@ -1,82 +1,15 @@
 You can tweak almost any aspect of Punch's default behaviour from configurations. By default, the main configuration file for the project is named `config.json` and it's stored in the top-level directory of the project. 
 
+### Organizing Configurations
+
 If you feel maintaining all configurations within a single file is getting cumbersome, you can split configurations for each section into its own file and store them all in a directory named `config`. 
 
 Since, most Punch commands accepts a configuration path explicitly, you can have multiple configurations for same project and provide the appropriate one during the run-time (imagine using different configurations for development, staging and live environments). 
 
-Here is the default configuration used by Punch. You can extend or override any of the properties defined here.
+Take a look at the [[default configuration|https://github.com/laktek/punch/blob/master/lib/default_config.js]] used by Punch. You can override or extend any of the properties defined here.
 
-```javascript
-	{
-		"template_dir": "templates",
-		"content_dir": "contents",
-		"output_dir": "public",
-		"shared_content": "shared",
+### Defining Configurations
 
-		"asset_bundling": {
-			skip_hosts: ["localhost", "127.0.0.1", ".local"],
-			fingerprint: false
-		},
-
-		"bundles": {
-		},
-
-		"generator": {
-			"blank": false,
-			"skip_paths": []
-		},
-
-		"publish": {
-			"generate": true
-		},
-
-		"plugins": {
-			"cache_store": path.join(__dirname, "cache_store.js"),
-			"template_handler": path.join(__dirname, "template_handler.js"),
-			"content_handler": path.join(__dirname, "content_handler.js"),
-			"template_engine": path.join(__dirname, "template_engines/mustache_engine.js"),
-
-			"parsers": {
-				".markdown": path.join(__dirname, "parsers/markdown.js")
-			},
-
-			"publishers": {
-				"s3": path.join(__dirname, "publishers/s3.js"),
-				"sftp": path.join(__dirname, "publishers/sftp.js")
-			},
-
-			"compilers": {
-				".js": path.join(__dirname, "compilers/coffee_script.js"),
-				".css": path.join(__dirname, "compilers/less.js")
-			},
-
-			"minifiers": {
-				".js": path.join(__dirname, "minifiers/uglify.js"),
-				".css": path.join(__dirname, "minifiers/cssmin.js")
-			},
-
-			"helpers": {
-				"text_helper": path.join(__dirname, "helpers/text_helper.js"),
-				"list_helper": path.join(__dirname, "helpers/list_helper.js"),
-				"datetime_helper": path.join(__dirname, "helpers/datetime_helper.js"),
-				"asset_bundle_helper": path.join(__dirname, "helpers/asset_bundle_helper.js")
-			},
-
-			"generator_hooks": {
-				"console_hook": path.join(__dirname, "generator_hooks/console_output.js")
-			}
-		},
-
-		"server": {
-			"port": 9009,
-			"cache": {
-				"max_age": 0,
-				"directives": [ "public" ] 
-			}
-		}
-
-	}
-```
 When you define a primitive-value (string, integer and boolean) property, it will override the default value specified for it. However, properties having Object and Array literals as the values will be extended with the properties you define. 
 
 Let's try to understand this from an example:
@@ -108,8 +41,7 @@ If you want to force Punch to override the default value, you have to append the
 ```
 This will override the default parsers list with the one you defined, making Text, the only available parser.
 
-
-### What each configuration option means 
+### All available configuration options 
 
 **template_dir** - Path of the template directory (default: `templates`)
 
