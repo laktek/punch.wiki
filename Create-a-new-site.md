@@ -1,8 +1,14 @@
-To generate a site, you should store site's templates and contents in two separate directories. You can use the `punch setup` to create this default directory structure.
+A new site can be created by running the command, `punch setup`. If you specify a path, the new site will be created there.
 
 ```bash
-punch setup [path]
+	punch setup mysite
 ```
-If no `path` is given, command will be setup the structure inside current directory. Otherwise, it will create a new directory for the path. For example, `punch setup ~/sites/my_punch_site` will create a directory named `my_punch_site` in `~/sites`. 
 
-Apart from the templates and contents directories, `punch setup` will also create a `config.json` file with the default configurations. Edit this file to [[change the default configurations | Configuration options]].
+In the above example, site will be created in a directory named `mysite` relative to the current path. If you don't specify a path, new site will be created in the current path.
+
+You can also specify a boilerplate to use when creating the site. When a boilerpalte is provided, Punch will simply copy its structure to your new site. There are several publicly available [[Boilerplates]] that you can download. Also, you can use one of your existing Punch projects as the boilerplate for the new one.
+
+```bash
+ punch setup mysite -t ~/resources/boilerplates/backfist 
+
+This will create a new site using the boilerplate at `~/resources/boilerplates/backfist`.

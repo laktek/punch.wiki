@@ -1,29 +1,46 @@
 # Welcome to Punch Wiki 
 
-This wiki servers as the official documentation for [Punch](http://laktek.github.com/punch). Please feel free to contribute. 
+This is the main guide for [Punch](http://laktek.github.com/punch). Please feel free to contribute. 
 
 ## Getting Started
 * [[Installation]]
-* [[Quick tutorial]]
+* [[Few Basic Concepts]]
+* [[Quick Tutorial]]
 
-## Life Cycle 
-* [[Create a new site]]
-* [[Configuration options]]
-* [[Create templates]]
-* [[Prepare content]]
-* [[Preview changes]]
-* [[Publish the site]]
+## Workflow 
+* [[Create a New Project]]
+* [[Tweak Configurations]]
+* [[Site Structure - Static Files, Layouts & Partials|Site Structure]]
+* [[Add Content]]
+* [[Use Helpers]]
+* [[Precompile CoffeeScript/LESS]]
+* [[Minify and Bundle Assets]]
+* [[Preview Changes]]
+* [[Generate Static Pages]]
+* [[Publish the Site]]
 
-## How To's 
-* [[Use Punch for client-side rendering]]
+## Punch Object Model 
+* [[How Punch Works]]
+* [[Content Handler]]
+* [[Template Handler]]
+* [[Template Engine]]
+* [[Cache Store]]
+* [[Helpers]]
+* [[Generator Hooks]]
+* [[Parsers]]
+* [[Publishers]]
+* [[Compilers]]
+* [[Minifiers]]
+* [[Using Punch server as a middleware]]
 
-## Get Involved 
-* [[Report issues]]
-* [[Bug fixes and developing new features]]
-* [[Improve the homepage]]
-* [[Contribute to wiki]]
+## Community 
+* [[Plugins]]
+* [[Boilerplates]]
+* [[Contribution Guidelines]]
+* [[Other ways to get involved]]
 
-## Out in the Wild 
+## Extra 
+* [[Samples]]
 * [[Sites using Punch]]
 * [[Blog posts about Punch]]
 

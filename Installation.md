@@ -1,18 +1,16 @@
 Punch is based on Node.js and has to be installed as a <abbr titile="Node Package Manager">npm</abbr> package. 
 
-* First, download and install Node.js. http://nodejs.org/#download 
+* Download and install Node.js. http://nodejs.org/#download 
 
-* Then, run the following command to install npm:
-
- `curl http://npmjs.org/install.sh | sh`
-
-* Install Punch as a global npm package.
+* Then, open up your terminal and enter the following command: 
 
  `npm install -g punch`
 
-* Finally, run `punch`. 
+This will install Punch as a global npm package.
 
-You should see the list of available commands, if `Punch` was successfully installed.
+* Finally, enter `punch` in the terminal. 
+
+If `Punch` was installed correctly, you should see a list of available commands.
 
 **Note**: Please [follow this guide](https://github.com/laktek/punch/wiki/Windows) to install Punch on Windows.
 
