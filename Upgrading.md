@@ -1,4 +1,4 @@
-In version 0.4, Punch underwent major rewrite at the core. This introduced certain modifications to the flow and how projects should be organized. If your site was created using a version prior to 0.4, follow these tips may help you to migrate it to the new version.
+In version 0.4, Punch underwent major rewrite at the core. This introduced certain modifications to the flow and how projects should be organized. If your site was created using a version prior to 0.4, these tips may help you to migrate it to the new version.
 
 * In the earlier versions, you had to define a layout for each page you have in the site. But with version 0.4, you can have inheritable layouts. Read the [[Layouts]] section for more details.
 
