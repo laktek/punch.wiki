@@ -1,6 +1,6 @@
 # Punch Guide 
 
-This is the main guide for [Punch](http://laktek.github.com/punch). Please feel free to contribute and improve. 
+This is the main guide for [Punch](http://laktek.github.com/punch). Please feel free to contribute and improve.
 
 ## Usage
 * [[Installation]]
@@ -8,13 +8,13 @@ This is the main guide for [Punch](http://laktek.github.com/punch). Please feel 
 * [[Creating a New Site]]
 * [[Few Basic Concepts]]
 * [[Configuration Options]]
-* [[Layouts]]
+* [[Templates]]
 * [[Contents]]
 * [[Helpers]]
-* [[Precompilers]]
+* [[Pre-Processors]]
 * [[Asset Bundles]]
 * [[Generating a Site]]
-* [[How to Publish a Site]]
+* [[Publishing a Site]]
 * [[Components of Punch]]
 
 ## Community 

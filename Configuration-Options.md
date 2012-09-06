@@ -6,7 +6,7 @@ If you feel maintaining all configurations within a single file is getting cumbe
 
 Since, most Punch commands accepts a configuration path explicitly, you can have multiple configurations for same project and provide the appropriate one during the run-time (imagine using different configurations for development, staging and live environments). 
 
-Take a look at the [[default configuration|https://github.com/laktek/punch/blob/master/lib/default_config.js]] used by Punch. You can override or extend any of the properties defined here.
+Take a look at the [default configuration](https://github.com/laktek/punch/blob/master/lib/default_config.js) used by Punch. You can override or extend any of the properties defined here.
 
 ### Defining Configurations
 
@@ -26,7 +26,7 @@ Let's try to understand this from an example:
 	}
 ```
 
-The above configuration will override project's default "template_dir" with the given template path. But the definition of parsers will extend the list of existing parsers with the new one. It means now the project have both Markdown and Text parsers.
+The above configuration will override project's default `template_dir` with the given template path. But the definition of parsers will extend the list of existing parsers with the new one. It means now the project have both Markdown and Text parsers.
 
 If you want to force Punch to override the default value, you have to append the term `Override` to the property name.
 
@@ -56,7 +56,6 @@ This will override the default parsers list with the one you defined, making Tex
 - **skip_hosts** - Hosts to exempt from asset bundling. Usualy these are the localhosts. (default: ["localhost", "127.0.0.1", ".local"])
 
 -	**fingerprint** - When set to true, a timestamp based fingerprint will be appended to bundle file's name. Useful for easy cache busting in CDN based setups (default: false)
-
 
 **bundles** - Specify available asset bundles. Check the section [[Minfify-and-Bundle-Assets]] for more details.
 
