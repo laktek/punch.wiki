@@ -12,7 +12,7 @@ In version 0.4, Punch underwent major rewrite at the core. This introduced certa
 	"publish" : {
 		"strategy" : "s3", 
 		"options" : {
-			"key" : "key"
+		  "key" : "key"
 		, "secret" : "secret"
 		, "bucket" : "bucketname"
 		}
