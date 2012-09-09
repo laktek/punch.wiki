@@ -15,10 +15,11 @@ Here's how a sample content object for a page would look like:
 			"title": "CEO",
 			"profile_pic": "/img/boss.png",
 			"profile": "He's the World's Best Boss."
-		}
+		},
+		//snip
 	]
 }
-``` 
+```
 
 In layouts, you can use the property names to call the values defined in a content object. 
 
