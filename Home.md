@@ -6,7 +6,7 @@ This is the main guide for [Punch](http://laktek.github.com/punch). Please feel 
 * [[Installation]]
 * [[Upgrading from an Older Version|Upgrading]]
 * [[Creating a New Site]]
-* [[Few Basic Concepts]]
+* [[Organizing the Project]]
 * [[Configuration Options]]
 * [[Templates]]
 * [[Contents]]
