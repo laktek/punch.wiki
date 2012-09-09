@@ -30,9 +30,9 @@ Organization of files in a typical Punch project will look like this:
 	|    | 		| -- seo.html 
 
 
-Separation of content from its presentation, is one of the primary design goals of Punch. This will help you to create sites that are easy to maintain and extend (eg. Localization & A/B testing).
+Separation of content from its presentation, is one of the primary design goals of Punch. This will help you to create sites that are easy to maintain and extend (eg. Targeting mobiles, Localization & A/B testing).
 
-By default Punch, creates two directories for this purpose named `contents` and `templates`. All the information you want to communicate to the users should  placed in `contents` and the materials that aids the presentation of this information (layouts & assets) should be placed in `templates`. Refer the sections on [[Contents]] and [[Templates]], to learn more about their hierarchical organization. 
+By default, Punch creates two directories named `contents` and `templates` for this purpose. All the information you want to communicate to the users should  be placed in `contents` and the materials that aids the presentation of the information (layouts & assets) should be placed in `templates`. Refer the sections on [[Contents]] and [[Templates]], to learn more about their hierarchical organization. 
 
 The [[Configuration Options]] for the project should be defined in the `config.json`.
 
