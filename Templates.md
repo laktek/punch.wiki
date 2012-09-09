@@ -4,7 +4,7 @@ All materials, that aids the communication of information, are considered as pre
 
 Layouts define how content must be presented. For each page request, Punch passes the matching layout and content to the template engine, which outputs the rendered page. The layouts must be written using the enabled template engine format. 
 
-**Note**: [Mustache]() is the default template engine used in Punch. You also have the option to use other template engines, such as [Handlebars]() instead of Mustache.
+**Note**: [Mustache](https://mustache.github.com) is the default template engine used in Punch. You also have the option to use other template engines, such as [Handlebars](https://github.com/laktek/punch-engine-handlebars) instead of Mustache.
 
 There are 3 types of layouts in Punch:
 
