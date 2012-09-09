@@ -7,6 +7,7 @@ Organization of files in a typical Punch project will look like this:
 	|    | -- _about
 	|    |    | -- history.markdown
 	|    | -- services 
+	|    | 		| -- index.json 
 	|    | 		| -- web_design.json 
 	|    | 		| -- web_hosting.json 
 	|    | 		| -- seo.json 
@@ -23,6 +24,7 @@ Organization of files in a typical Punch project will look like this:
 	|    |    | -- logo.jpg
 	|    | -- index.html
 	|    | -- services 
+	|    | 		| -- index.html 
 	|    | 		| -- web_design.html 
 	|    | 		| -- web_hosting.html 
 	|    | 		| -- seo.html 
@@ -30,7 +32,7 @@ Organization of files in a typical Punch project will look like this:
 
 Separation of content from its presentation, is one of the primary design goals of Punch. This will help you to create sites that are easy to maintain and extend (eg. Localization & A/B testing).
 
-By default Punch, creates two directories for this purpose named `contents` and `templates`. All the information you want to communicate to the users should  placed in `contents` and the materials that aids the presentation of this information (layouts & assets) should be placed in `templates`. Refer to the sections on [[Contents]] and [[Templates]], to learn more on how to structure them. 
+By default Punch, creates two directories for this purpose named `contents` and `templates`. All the information you want to communicate to the users should  placed in `contents` and the materials that aids the presentation of this information (layouts & assets) should be placed in `templates`. Refer the sections on [[Contents]] and [[Templates]], to learn more about their hierarchical organization. 
 
 The [[Configuration Options]] for the project should be defined in the `config.json`.
 
