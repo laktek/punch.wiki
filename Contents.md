@@ -15,8 +15,7 @@ Here's how a sample content object for a page would look like:
 			"title": "CEO",
 			"profile_pic": "/img/boss.png",
 			"profile": "He's the World's Best Boss."
-		},
-		//snip
+		}
 	]
 }
 ``` 
