@@ -11,11 +11,22 @@ This is the main guide for [Punch](http://laktek.github.com/punch). Please feel 
 * [[Templates]]
 * [[Contents]]
 * [[Helpers]]
-* [[Pre-Processors]]
+* [[Pre-Compiling Assets]]
 * [[Asset Bundles]]
 * [[Generating a Site]]
 * [[Publishing a Site]]
-* [[Components of Punch]]
+
+## Customizing Punch
+* [[Adding Helpers]]
+* [[Writing a Custom Content Handler]]
+* [[Adding a New Template Engine]]
+* [[Adding Content Parsers]]
+* [[Adding Compilers]]
+* [[Adding Minfiers]]
+* [[Adding Publishers]]
+* [[Adding Generator Hooks]]
+* [[Writing a Custom Template Handler]]
+* [[Writing a Custom Cache Store]]
 
 ## Community 
 * [[Plugins]]

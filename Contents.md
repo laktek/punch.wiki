@@ -59,4 +59,4 @@ There are some contents that needs to be available to all pages of the site. For
 
 ### Write your own content handler
 
-Though the default content handler of Punch works with the local file system, you can easily extend Punch to consume content from any data source that can output JSON. This could be a REST API, relational database like [Postgre](http://www.postgresql.org/), a document store like [MongoDB](http://www.mongodb.org/) or a backend service like [Firebase](http://www.firebase.com/). [[Writing your own content handler|Writing Your Own Content Handler]] section will cover this in depth.
+Though the default content handler of Punch works with the local file system, you can easily customize Punch to consume content from any data source that can output JSON. This could be a REST API, relational database like [Postgre](http://www.postgresql.org/), a document store like [MongoDB](http://www.mongodb.org/) or a backend service like [Firebase](http://www.firebase.com/). [[Writing a Custom Content Handler]] section, will provide more details.
