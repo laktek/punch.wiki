@@ -1,4 +1,4 @@
-In Punch, content for a page should be defined as a JSON object. These `.json` files should be placed in `contents` directory to form the site structure. 
+In Punch, content for a page should be defined as a JSON object. These content objects must be saved as `.json` files in the `contents` directory to form the site structure. 
 
 A content object can be composed of standard JSON data types such as strings, numbers, booleans, arrays and objects.
 
@@ -16,7 +16,7 @@ Here's how a sample content object for a page would look like:
 			"profile_pic": "/img/boss.png",
 			"profile": "He's the World's Best Boss."
 		},
-		...
+		//snip
 	]
 }
 ``` 
@@ -26,7 +26,7 @@ In layouts, you can use the property names to call the values defined in a conte
 Here's how we would define the layout to render the above content object.
 
 ```mustache
-...
+<!--snip-->
 <h2>{{title}}</h2>
 <div>
 	<img src="{{banner_img}}">
@@ -42,7 +42,7 @@ Here's how we would define the layout to render the above content object.
 	</li>
 {{/team}
 </ul>
-...
+<!--snip-->
 ```
 
 ### Extended contents
