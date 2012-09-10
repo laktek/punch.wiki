@@ -11,7 +11,7 @@ This is the main guide for [Punch](http://laktek.github.com/punch). Please feel 
 * [[Templates]]
 * [[Contents]]
 * [[Helpers]]
-* [[Pre-Compiling Assets(CoffeeScript, LESS)|Pre-Compiling Assets]]
+* [[Pre-Compiling Assets (CoffeeScript, LESS)|Pre-Compiling Assets]]
 * [[Asset Bundles]]
 * [[Generating a Site]]
 * [[Publishing a Site]]

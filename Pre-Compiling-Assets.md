@@ -4,9 +4,7 @@ Similar to static assets(JS and CSS), pre-compilable assets should also be place
 
 For example, if you have a LESS file in `templates/assets/styles.less`, you can simply call it as `/assets/styles.css`, to get the CSS output.
 
-Check this screencast of editing a LESS file with Punch, to get a better idea of the development workflow:
-
-<iframe src="http://www.screenr.com/embed/5rJ8" width="650" height="396" frameborder="0"></iframe>
+[Check this screencast](http://www.screenr.com/5rJ8) of editing a LESS file with Punch, to get a better idea of the development workflow:
 
 ### Supporting other Pre-Compilers 
 
