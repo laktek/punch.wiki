@@ -21,7 +21,7 @@ This is the main guide for [Punch](http://laktek.github.com/punch). Please feel 
 * [[Writing a Custom Content Handler]]
 * [[Adding a New Template Engine]]
 * [[Adding Content Parsers]]
-* [[Adding Compilers]]
+* [[Adding Pre-Compilers]]
 * [[Adding Minfiers]]
 * [[Adding Publishers]]
 * [[Adding Generator Hooks]]

@@ -16,7 +16,7 @@ Changes the given text to upcase.
 Changes the given text to downcase. 
 
 		{{#upcase}}Hello World{{/upcase}}
-	 "hello world" 
+		"hello world" 
 
 #### capitalize
 
@@ -133,13 +133,13 @@ Converts the given date-time representation (Unix time & other [compliant timest
 
 Inserts tags for the given stylesheet bundle.
 
-`{{#stylesheet_bundle}}/assets/all.css{{/stylesheet_bundle}}`
+		{{#stylesheet_bundle}}/assets/all.css{{/stylesheet_bundle}}
 
 #### javascript_bundle 
 
 Inserts tags for the given javascript bundle.
 
-`{{#javascript_bundle}}/assets/all.css{{/javascript_bundle}}`
+		{{#javascript_bundle}}/assets/all.css{{/javascript_bundle}}
 
 For more details about asset bundles, read the [[Asset Bundles]] section.
 
