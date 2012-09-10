@@ -24,7 +24,7 @@ This is the main guide for [Punch](http://laktek.github.com/punch). Please feel 
 * [[Adding Pre-Compilers]]
 * [[Adding Minfiers]]
 * [[Adding Publishers]]
-* [[Adding Generator Hooks]]
+* [[Writing Generator Hooks]]
 * [[Writing a Custom Template Handler]]
 * [[Writing a Custom Cache Store]]
 
