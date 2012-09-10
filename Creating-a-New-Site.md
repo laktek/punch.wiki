@@ -1,3 +1,4 @@
+
 You can create a new site by running the command, `punch setup`. Setup command accepts a destination directory path to create the site. It will create the directory if it doesn't already exist.
 
 ```bash

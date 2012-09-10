@@ -1,3 +1,4 @@
+
 Organization of files in a typical Punch project will look like this:
 
 	.

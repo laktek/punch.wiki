@@ -1,3 +1,4 @@
+
 In Punch, content for a page should be defined as a JSON object. These content objects must be saved as `.json` files in the `contents` directory to form the site structure. 
 
 A content object can be composed of standard JSON data types such as strings, numbers, booleans, arrays and objects.

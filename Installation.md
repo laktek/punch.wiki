@@ -1,3 +1,4 @@
+
 Punch is based on Node.js and has to be installed as a <abbr titile="Node Package Manager">npm</abbr> package. 
 
 * First you should download and install Node.js: [[http://nodejs.org/#download]]

@@ -1,3 +1,4 @@
+
 You can tweak almost any aspect of Punch's default behaviour from configurations. By default, the main configuration file for the project is named `config.json` and it's stored in the top-level directory of the project. 
 
 ### Organizing Configurations
