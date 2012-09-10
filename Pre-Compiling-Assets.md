@@ -1,9 +1,12 @@
+It is painless to use pre-compilable assets such as [CoffeeScript](http://coffeescript.org/) and [LESS](http://lesscss.org/) in Punch. Every time you make a change, Punch will automaticaly re-compile them.
 
-Writing [CoffeeScript](http://coffeescript.org/) and [LESS](http://lesscss.org/) is painless with Punch. Punch will automaticaly compile them to JS and CSS every time you make a change. This will allow you to enjoy a productive, hassle-free development workflow. 
+Similar to static assets(JS and CSS), pre-compilable assets should also be placed within the `templates` directory. Then you can call them in the layouts, as you would call a static asset. 
 
-Similar to static JS and CSS assets CoffeeScript and LESS files should also be placed within the `templates` directory. When calling them in the layouts, use the path of intended output. 
+For example, if you have a LESS file in `templates/assets/styles.less`, you can simply call it as `/assets/styles.css`, to get the CSS output.
 
-For example, if you have a LESS file in `templates/assets/styles.less`; Calling `<link rel="stylesheet" type="text/css" media="screen" href="/assets/styles.css">` will give the generated CSS file.
+Check this screencast of editing a LESS file with Punch, to get a better idea of the development workflow:
+
+<iframe src="http://www.screenr.com/embed/5rJ8" width="650" height="396" frameborder="0"></iframe>
 
 ### Supporting other Pre-Compilers 
 
