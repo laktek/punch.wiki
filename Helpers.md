@@ -36,6 +36,8 @@ Replaces whitespace between words with dashes (`{{#dasherize}}hello world{{/dash
 
 Replaces whitespace between words with underscores (`{{#underscored}}hello world{{/underscored}}` - "hello_world")
 
+***
+
 ### List Helpers
 
 #### format_list
@@ -49,6 +51,8 @@ Gives the first item in the list. (`{{#first}}Peter,John,Andrew{{/first}}` - "Pe
 #### last
 
 Gives the last item in the list. (`{{#first}}Peter,John,Andrew{{/first}}` - "Andrew")
+
+****
 
 ### Date Time Helpers
 
@@ -71,6 +75,8 @@ Converts the given date-time representation (Unix time & other common date-time 
 #### iso_date 
 
 Converts the given date-time representation (Unix time & other common date-time representations) to ISO date-time representation - (`{{iso_date}}1343870833300{{/iso_date}}` - "2012-08-02T01:27:13.300Z") 
+
+***
 
 ### Asset Bundle Helpers
 
