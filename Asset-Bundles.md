@@ -31,9 +31,9 @@ There are two special helper tags that you can use in layouts, to call the bundl
 
 Outputs:
 
-	```html
-		<script src="/assets/all-1347328703775.js"></script>
-	```
+```html
+	<script src="/assets/all-1347328703775.js"></script>
+```
 
 Similarly,
 
@@ -41,9 +41,9 @@ Similarly,
 
 Outputs:
 
-	```html
-		<link rel="stylesheet" type="text/css" media="screen" href="/assets/all-1347328703775.css">
-	```
+```html
+	<link rel="stylesheet" type="text/css" media="screen" href="/assets/all-1347328703775.css">
+```
 
 Bundle helper tags will add a fingerprint (the last-modified date of bundle in Unix time) to the bundle path it outputs. This is useful to bust the caches, if you serve the assets through a content delivery network(CDN).
 
@@ -60,7 +60,7 @@ If you are running the Punch server in a local environment (host is `localhost`,
 You can add more hosts to treat as local environments by specifying the `skip_hosts` property under `asset_bundling`.
 
 	asset_bundling: {
-		skip_hosts: ["mysite.dev"],
+		skip_hosts: ["mysite.dev"]
 	}
 
 However, when the pages are generated with `punch generate` command, bundle helper will add the tag for the bundled file as expected.
