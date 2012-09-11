@@ -33,7 +33,7 @@ Outputs:
 
 	```html
 		<script src="/assets/all-1347328703775.js"></script>
-	```	
+	```
 
 Similarly,
 
