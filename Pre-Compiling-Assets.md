@@ -1,4 +1,4 @@
-It is painless to use pre-compilable assets such as [CoffeeScript](http://coffeescript.org/) and [LESS](http://lesscss.org/) in Punch. Every time you make a change, Punch will automatically re-compile them.
+It is painless to use compilable assets such as [CoffeeScript](http://coffeescript.org/) and [LESS](http://lesscss.org/) in Punch. Every time you make a change, Punch will automatically re-compile them.
 
 Similar to static assets(JavaScript and CSS), pre-compilable assets should also be placed within the `templates` directory. Then you can call them in the layouts, as you would call a static asset. 
 
