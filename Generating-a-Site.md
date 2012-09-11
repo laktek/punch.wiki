@@ -20,8 +20,8 @@ Sometimes, you may need to exclude certain paths from generation. For example, i
 
 		"generator" : {
 			"skip_paths" : [ 
-												"/assets/less*",
-												"/*.psd"
+											"/assets/less*",
+										 	"/*.psd"
 										 ]
 		}
 

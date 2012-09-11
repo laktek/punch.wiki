@@ -28,11 +28,11 @@ SFTP publishing strategy can be used to publish your site to any server with SFT
 		"publish"       : {
 			"strategy" : "sftp",
 			"options" : {
-				"host" : "hostname"
-			,	"username" : "sftpuser"
-			, "port" : "22"
-			, "private_key" : "~/.ssh/id_rsa"
-			, "upload_path" : "/var/www/"
+				"host" : "hostname",
+				"username" : "sftpuser"m
+				"port" : "22",
+				"private_key" : "~/.ssh/id_rsa",
+				"upload_path" : "/var/www/"
 			}
 		}
 
