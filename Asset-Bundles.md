@@ -1,4 +1,4 @@
-With Punch you can easily minify and bundle your JavaScript and CSS assets. These are recommended best practices for any non-trivial site, where [loading time](https://developers.google.com/speed/docs/best-practices/payload#MinifyJS) and [performance](https://developers.google.com/speed/docs/best-practices/rtt#CombineExternalJS) matters. 
+With Punch you can easily minify and bundle your JavaScript and CSS assets. These are recommended best practices for any web site, since [loading time](https://developers.google.com/speed/docs/best-practices/payload#MinifyJS) and [performance](https://developers.google.com/speed/docs/best-practices/rtt#CombineExternalJS) can make significant impact on the user experience. 
 
 ### Defining Bundles
 
