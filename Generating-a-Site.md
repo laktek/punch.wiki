@@ -22,7 +22,7 @@ Sometimes, you may need to exclude certain paths from generation. For example, i
 			"skip_paths" : [ 
 				          "/assets/less*",
 					  "/*.psd"
-				       ]
+				        ]
 		}
 
 Note, that you can use regular expressions to match the paths.
