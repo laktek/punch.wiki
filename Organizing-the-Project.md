@@ -13,7 +13,7 @@ Organization of files in a typical Punch project will look like this:
 	|    | 		| -- web_hosting.json 
 	|    | 		| -- seo.json 
 	| -- templates
-	|		 | -- _layout.mustache
+	|    | -- _layout.mustache
 	|    | -- assets
 	|    |    | -- logo.jpg
 	|    | -- index.mustache

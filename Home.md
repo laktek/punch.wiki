@@ -17,7 +17,7 @@ This is the main guide for [Punch](http://laktek.github.com/punch). Please feel 
 * [[Publishing a Site]]
 
 ## Customizing Punch
-* [[Adding Helpers]]
+* [[Writing Custom Helpers]]
 * [[Writing a Custom Content Handler]]
 * [[Adding a New Template Engine]]
 * [[Adding Content Parsers]]

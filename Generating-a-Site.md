@@ -1,10 +1,10 @@
-The `punch generate` (or `punch g`) command will create the full site in the `output` directory (by rendering all pages and preparing assets). 
+Running the command, `punch generate` (or `punch g`) will prepare the full-site in `output` directory by rendering all pages and copying assets.
 
 If you're using `punch publish` command to publish your site, it will automatically generate the site before publishing.
 
 ### Forcing a Full-Site Generation
 
-By default, Punch will generate the existing files (in `output` directory) if they are not modified. However, if you want to force a full generation, run the generate command with `--blank` option.
+By default, Punch will not generate the existing files (in `output` directory), if they are not modified. However, if you want to force a full generation, run the generate command with `--blank` option.
 
 		punch g --blank
 
@@ -21,7 +21,7 @@ Sometimes, you may need to exclude certain paths from generation. For example, i
 		"generator" : {
 			"skip_paths" : [ 
 												"/assets/less*",
-												"/assets/mocks/*
+												"/*.psd"
 										 ]
 		}
 
