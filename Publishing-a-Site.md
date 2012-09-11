@@ -29,7 +29,7 @@ SFTP publishing strategy can be used to publish your site to any server with SFT
 			"strategy" : "sftp",
 			"options" : {
 				"host" : "hostname",
-				"username" : "sftpuser"m
+				"username" : "sftpuser",
 				"port" : "22",
 				"private_key" : "~/.ssh/id_rsa",
 				"upload_path" : "/var/www/"
