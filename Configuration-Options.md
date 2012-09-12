@@ -1,4 +1,3 @@
-
 You can tweak almost any aspect of Punch's default behaviour from configurations. By default, the main configuration file for the project is named `config.json` and it's stored in the top-level directory of the project. 
 
 ### Organizing Configurations
@@ -34,7 +33,7 @@ If you want to force Punch to override the default value, you have to append the
 ```javascript
 	{
 		"plugins": {
-			"parsersOverrde": {
+			"parsersOverride": {
 				".txt": "text_parser.js" 
 			}
 		}
