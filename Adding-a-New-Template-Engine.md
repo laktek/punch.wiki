@@ -1,7 +1,5 @@
 In this section, you will learn how to add a new templating engine to Punch. Code samples in this section is from the implementation of [Handlebars engine for Punch](https://github.com/laktek/punch-engine-handlebars).
 
-**Note**: All plugins and extensions to Punch should be written as NPM packages.
-
 Punch provides a BaseEngine, which we can inherit for our engine implementation.
 
 ```javacript
@@ -29,7 +27,7 @@ We need specify the file extension used by this template engine.
 The meat of the template engine implementation is the defintion of the `renderFunction`. When rendering a page, Punch will call the `renderFunction` of the selected template engine. It will pass the following data as arguments:
 
 * layout (as a string)
-* Content bject (content available for the page as name-value pairs)
+* Content object (content available for the page as name-value pairs)
 * Partials object (partials available for the page as name-value pairs)
 * Helpers object (helpers available for the page as name-value pairs)
 
@@ -45,7 +43,7 @@ The meat of the template engine implementation is the defintion of the `renderFu
 
 Depending on the template engine you may have to decide how to handle the partials and helpers.
 
-### How to use a custom Template Engine in Punch
+### How to use a custom template engine in Punch
 
 To use a custom template engine in a project, you have to specify it in the project's configuration (`config.json`) under `plugins`. 
 

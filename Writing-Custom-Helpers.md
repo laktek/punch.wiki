@@ -4,8 +4,6 @@ Punch ships with a minimal set of [[default helpers|Helpers]]. But you can easil
 
 [AssetBundleHelper](https://github.com/laktek/punch/blob/master/lib/helpers/asset_bundle_helper.js), which is available in Punch as a default helper and [SiteHelpers](https://github.com/laktek/favtweets/blob/master/site_helpers.js) in [FavTweets](https://github.com/laktek) are good case studies to understand the capabilities of helpers.
 
-As any other piece in Punch, helpers must also be implemented as node modules.
-
 ### Setup
 
 Punch will load (require) all available helpers when you start the server or calls `punch generate`. After loading a helper, Punch will call the `setup` function of the helper. It will pass configuration options defined for the site as an object.
@@ -22,7 +20,6 @@ When serving a request, Punch will call the `get` function in each available hel
 
 ```javascript
 	get: function(basepath, file_extension, options, callback){
-		var self = this;	
 		var error = null;
 		var tag_helpers = {};
 		var block_helpers = {};
