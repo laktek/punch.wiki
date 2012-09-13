@@ -5,6 +5,8 @@ In version 0.4, Punch underwent major rewrite at the core. This introduced certa
 
 * Apart from the JSON files named after page names, Punch allowed you to define extended content such as Markdown files inside a directory named by the page name. From version 0.4, these extended directory names must be preceded with an underscore (eg. `index` > `_index`). This will allow you to easily figure out the extended content directories from the directories used for separatng sections.
 
+* Default output directory was changed from `public` to `output`.
+
 * Some of the old configuration options became obsolete and some new configuration options were added. Check [[Configuration Options]] for updated list of configurations. 
 
 * To publish a site, now you only need to run `punch publish` (or `punch p`). No need to specify the strategy in the command. Instead, you have to specify the publishing strategy and options in `config.json` as follows:
