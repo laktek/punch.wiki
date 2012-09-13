@@ -17,12 +17,12 @@ module.exports = {
 
 Custom pre-compiler should implement a `compile` function, which takes in an input, filename (Punch will pass the name of the file that needs to be compiled) and a callback. After compilation is done, the callback should be invoked with the output (or an error).
 
-### How to use a custom pre-compiler
+### How to add a custom pre-compiler
 
 To use a custom pre-compiler in a project, you have to specify it in the project's configuration (`config.json`) under `plugins`. 
 
-		plugins: {
-			parsers: {
+		"plugins": {
+			"compilers": {
 				".js": "custom_compiler" 
 			}
 		}

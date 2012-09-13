@@ -19,12 +19,12 @@ module.exports = {
 
 Custom minifier should implement a `minify` function, which takes in an input and a callback. After compilation is done, the callback should be invoked with the output (or an error).
 
-### How to use a custom minifier 
+### How to add a custom minifier 
 
 To use a custom minifier in a project, you have to specify it in the project's configuration (`config.json`) under `plugins`. 
 
-		plugins: {
-			parsers: {
+		"plugins": {
+			"parsers": {
 				".css": "custom_minifer" 
 			}
 		}

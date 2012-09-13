@@ -43,12 +43,12 @@ The meat of the template engine implementation is the defintion of the `renderFu
 
 Depending on the template engine you may have to decide how to handle the partials and helpers.
 
-### How to use a custom template engine in Punch
+### How to use a custom template engine
 
 To use a custom template engine in a project, you have to specify it in the project's configuration (`config.json`) under `plugins`. 
 
-		plugins: {
-			template_engine: "punch-engine-handlebars" 
+		"plugins": {
+			"template_engine": "punch-engine-handlebars" 
 		}
 
 Note that, plugin's path should be a valid [Node.js module path](http://nodejs.org/api/modules.html#modules_modules).

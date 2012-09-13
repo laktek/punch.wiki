@@ -20,12 +20,12 @@ module.exports = {
 
 Parser should define a `parse` function, that takes in an input and a callback. After parsing, the callback should be invoked with the output (or an error).
 
-### How to use a custom parser
+### How to add a custom parser 
 
 To use a custom parser in a project, you have to specify it in the project's configuration (`config.json`) under `plugins`. 
 
-		plugins: {
-			parsers: {
+		"plugins": {
+			"parsers": {
 				".format": "custom_parser" 
 			}
 		}
