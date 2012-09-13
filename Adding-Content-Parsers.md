@@ -22,7 +22,7 @@ Parser should define a `parse` function, that takes in an input and a callback. 
 
 ### How to add a custom parser 
 
-To use a custom parser in a project, you have to specify it in the project's configuration (`config.json`) under `plugins`. 
+To use a custom parser in a project, you have to define it as a plugin in project's configuration (`config.json`). 
 
 		"plugins": {
 			"parsers": {

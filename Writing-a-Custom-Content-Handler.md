@@ -35,7 +35,7 @@ After fetching content, you must invoke the callback, as shown in the example.
 
 ### How to use a custom content handler
 
-To use a custom content handler in a project, you have to specify it in the project's configuration (`config.json`) under `plugins`. 
+To use a custom content handler in a project, you have to define it as a plugin in project's configuration (`config.json`). 
 
 		"plugins": {
 			"content_handler": "custom_content_handler" 

@@ -45,7 +45,7 @@ Depending on the template engine you may have to decide how to handle the partia
 
 ### How to use a custom template engine
 
-To use a custom template engine in a project, you have to specify it in the project's configuration (`config.json`) under `plugins`. 
+To use a custom template engine in a project, you have to define it as a plugin in project's configuration (`config.json`). 
 
 		"plugins": {
 			"template_engine": "punch-engine-handlebars" 

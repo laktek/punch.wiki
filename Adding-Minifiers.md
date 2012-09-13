@@ -21,7 +21,7 @@ Custom minifier should implement a `minify` function, which takes in an input an
 
 ### How to add a custom minifier 
 
-To use a custom minifier in a project, you have to specify it in the project's configuration (`config.json`) under `plugins`. 
+To use a custom minifier in a project, you have to define it as a plugin in project's configuration (`config.json`). 
 
 		"plugins": {
 			"parsers": {

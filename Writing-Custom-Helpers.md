@@ -60,9 +60,9 @@ The following code is from the [SiteHelper]() of [FavTweets] example. See how it
 
 You can optionally pass a last modified date for a helper call. This is useful for invalidating the cache and force rendering.
 
-### How to add a custom helper 
+### How to use a custom helper 
 
-To use a custom parser in a project, you have to specify it in the project's configuration (`config.json`) under `plugins`. 
+To use a custom helper in a project, you have to define it as a plugin in project's configuration (`config.json`). 
 
 		"plugins": {
 			"helpers": {

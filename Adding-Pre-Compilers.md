@@ -19,7 +19,7 @@ Custom pre-compiler should implement a `compile` function, which takes in an inp
 
 ### How to add a custom pre-compiler
 
-To use a custom pre-compiler in a project, you have to specify it in the project's configuration (`config.json`) under `plugins`. 
+To use a custom pre-compiler in a project, you have to define it as a plugin in project's configuration (`config.json`). 
 
 		"plugins": {
 			"compilers": {
