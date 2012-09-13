@@ -70,5 +70,5 @@ To use a custom helper in a project, you have to define it as a plugin in projec
 			}
 		}
 
-Custom helper should be specified as a valid [Node.js module path](http://nodejs.org/api/modules.html#modules_modules).
+Path of the custom helper should be specified as a valid [Node.js module path](http://nodejs.org/api/modules.html#modules_modules).
 
