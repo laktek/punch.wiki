@@ -22,7 +22,7 @@ This is the main guide for [Punch](http://laktek.github.com/punch). Please feel 
 * [[Writing a Custom Content Handler]]
 * [[Adding Content Parsers]]
 * [[Adding Pre-Compilers]]
-* [[Adding Minfiers]]
+* [[Adding Minifiers]]
 * [[Define a Custom Publishing Strategy]]
 * [[Writing Generator Hooks]]
 * [[Writing a Custom Template Handler]]
