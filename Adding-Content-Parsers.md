@@ -6,13 +6,19 @@ Here's how a parser should be implemented:
 module.exports = {
 	supportedExtensions: [".markdown", ".md"],
 
-	parse: function(input, callback){
+	parse: function(input, callback) {
 		var self = this;
 		var output, err;
 
 		// do the parsing
 
 		return callback(err, output);
+	},
+
+	setup: function(config) {
+		// Use configuration options.
+		// By convention, parser releated configurations
+		// must be set in config.parser (eg. config.parser.markdown)
 	}
 
 };

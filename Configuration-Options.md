@@ -65,6 +65,9 @@ This will override the default parsers list with the one you defined, making Tex
 
 - **skip_paths** - Specify paths to skip from generating as an array. Path values can contain regular expressions (eg. "/assets/less*") 
 
+**parser**
+
+- **markdown** - You can pass an options object to Markdown parser. This could be any valid option supported by [Marked](https://github.com/chjj/marked#options). 
 
 **publish**
 
