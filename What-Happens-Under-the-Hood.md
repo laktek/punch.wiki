@@ -12,7 +12,7 @@ Renderer is the heart of Punch. When a request (a URL) is passed to renderer, it
 
 * With a static resource available in `templates` that directly matches to the request. (eg. if you request `/favicon.ico`, it will serve the `templates/favicon.ico`)
 * With a resource available in `templates` that can be compiled to the request type. (eg. if you request `/assets/styles.css`, and there's a `templates/assets/styles.less`; it will compile and serve the LESS file.)
-* With the rendered output of a matching [[layout|Layouts]] and [[content|Contents]] (enhanced with [[helpers|Helpers]]). (eg. if you request `/products/tshirt.html`, Punch will render the content available in `contents/products/tshirt.json` using the layout `templates/products/_layout.mustache`)
+* With the rendered output of a matching [[layout|Templates]] and [[content|Contents]] (enhanced with [[helpers|Helpers]]). (eg. if you request `/products/tshirt.html`, Punch will render the content available in `contents/products/tshirt.json` using the layout `templates/products/_layout.mustache`)
 * With an error page (`templates/404.html`), if non of the above could be found.
 
 If you got a cached copy of the response, you can send its timestamp to renderer along with the request. Then renderer will only provide a response if the resources has been modified since the cached version.
