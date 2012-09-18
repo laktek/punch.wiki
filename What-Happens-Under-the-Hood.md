@@ -19,7 +19,7 @@ If you got a cached copy of the response, you can send its timestamp to renderer
 
 ### Server
 
-Punch's server is a regular HTTP server built using [Connect]() middleware. It uses default middelware to handle cookies, compressions and logging. Apart from that it uses a Punch specific middleware that interfaces with Punch's renderer and cache store.
+Punch's server is a regular HTTP server built using [Connect](http://www.senchalabs.org/connect/) middleware. It uses default middelware to handle cookies, compressions and logging. Apart from that it uses a Punch specific middleware that interfaces with Punch's renderer and cache store.
 
 Basically, the server forwards clients' requests to renderer and renderer's responses to the client. In between, it also manages the cache store. When a request comes in, server will notify the renderer the latest available response in the cache store and if the renderer says response hasn't modified; it will serve the cached response.
 
