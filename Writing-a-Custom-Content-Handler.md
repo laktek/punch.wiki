@@ -1,6 +1,6 @@
 By writing a custom content handler, you can fetch data for your site from any source that can output JSON. This could be a relational database like Postgre, REST API to a web service, document store like MongoDB or a backend service like Firebase. By writing custom content handler you can get Punch to power any kind of a site you want.
 
-In [FavTweets]() example, it uses a custom content handler to connect with Twitter API and fetch favorite tweets of a user.
+In [FavTweets](https://github.com/laktek/favtweets) example, it uses a custom content handler to connect with Twitter API and fetch favorite tweets of a user.
 
 Here's how an implmentation of custom content handler would look like: 
 
