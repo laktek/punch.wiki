@@ -36,4 +36,4 @@ This is the main guide for [Punch](http://laktek.github.com/punch). Please feel 
 * [[Sites using Punch]]
 * [[Blog posts about Punch]]
 * [[How to Get Involved]]
-* [[Coding Style Guide]]
+* [[Code Style Guide]]
