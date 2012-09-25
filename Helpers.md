@@ -15,7 +15,7 @@ Changes the given text to upcase.
 
 Changes the given text to downcase. 
 
-		{{#upcase}}Hello World{{/upcase}}
+		{{#downcase}}Hello World{{/downcase}}
 		"hello world" 
 
 #### capitalize
