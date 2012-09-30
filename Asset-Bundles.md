@@ -5,23 +5,50 @@ With Punch you can easily minify and bundle your JavaScript and CSS assets. Thes
 You have to define the bundles in `config.json`. Here's how a sample bundle configuration would look like: 
 
 			"bundles" : {
-				"/assets/all.js" : [
-					"/assets/js/jquery.1.8.js",
-					"/assets/js/site.js",
-					"/assets/js/sample.coffee"	
+				"/all.js" : [
+					"/js/jquery.1.8.js",
+					"/js/site.js",
+					"/js/sample.coffee"	
 				],
 
-				"/assets/all.css" : [
-					"/assets/styles.less",
-					"/assets/syntax.css"	
+				"/all.css" : [
+					"/css/styles.less",
+					"/css/syntax.css"	
 				]
 			}
 
 You have to specify a path as the name of the bundle. Bundle will be created at this path in the `output` directory. Files that need to be included in the bundle should be specified as an array (Punch will look for these paths in the `templates` directory). 
 
-Note that you can even specify compilable assets such as CoffeeScript and LESS in the bundle. Such assets will be compiled before adding to the bundle. 
+Apart from explicit asset paths, it's possible to give wildcard paths as follows:
 
-Make sure you always specify same type of assets in a bundle (don't mix JavaScript files in a CSS bundle).
+			"bundles" : {
+				"/css/module.css" : [
+					"/css/modules/*.css"
+				]
+			}
+
+In the above example, Punch will create a bundle all available CSS files in `templates/assets/css/modules`.
+
+Also, you can define nested bundles. Take a look at the example given below: 
+
+			"bundles": {
+					"/css/module.css": [
+							"/css/modules/*.css"
+					],
+					"/css/all.css": [
+							"/css/base.css",
+							"/css/layout.css",
+							"/css/theme.css",
+							"/css/state.css",
+							"/css/module.css"
+					]
+			}
+
+We have defined the bundle `/css/module.css` as an asset in `/css/all.css` bundle. When bundling `/css/all.css`, Punch will resolve and include the assets defined in `/css/module.css`. 
+
+Note that you can even specify compilable assets such as CoffeeScript and LESS in a bundle. Such assets will be compiled before adding to the bundle. 
+
+You should always specify the same type of assets in a bundle (don't mix JavaScript files in a CSS bundle).
 
 ### Bundle helper tags
 
