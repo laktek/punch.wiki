@@ -69,6 +69,16 @@ This will override the default parsers list with the one you defined, making Tex
 
 - **markdown** - You can pass an options object to Markdown parser. This could be any valid option supported by [Marked](https://github.com/chjj/marked#options). 
 
+```javascript
+	"parser": {
+		"markdown": {
+			"gfm": true,
+			"pedantic": false,
+			"sanitize": true
+		}
+	}
+```
+
 **publish**
 
 - **generate** - When set to true, site will be generated before publishing. (default: true)
