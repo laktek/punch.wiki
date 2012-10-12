@@ -57,7 +57,7 @@ This will override the default parsers list with the one you defined, making Tex
 
 -	**fingerprint** - When set to true, a timestamp based fingerprint will be appended to bundle file's name. Useful for easy cache busting in CDN based setups (default: false)
 
-**bundles** - Specify available asset bundles. Check the section [[Minfify-and-Bundle-Assets]] for more details.
+**bundles** - Specify available asset bundles. Check the section [[Minfify-and-Bundle-Assets|Pre-Compiling-Assets]] for more details.
 
 **generator**
 
@@ -85,7 +85,7 @@ This will override the default parsers list with the one you defined, making Tex
 
 **plugins** - All plugin paths should be valid node.js require paths. Start a paths name with ("./") to specify the path relative to the current project path.
 
-Refer relavant sections under [[Punch Object Model|How Punch Works]] to learn how to write a plugin to override or extend the default behaviour.
+Refer relavant sections under [[Punch Object Model|What-Happens-Under-the-Hood]] to learn how to write a plugin to override or extend the default behaviour.
 
 **server**
 
