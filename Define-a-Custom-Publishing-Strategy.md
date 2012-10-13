@@ -1,4 +1,4 @@
-Currently, you can [[publish a generated site|Publish a Site]] to Amazon S3 or to any other remote server that supports SFTP. If those doesn't fit your needs, you can easily define a custom publishing strategy. 
+Currently, you can [[publish a generated site|Publishing a Site]] to Amazon S3 or to any other remote server that supports SFTP. If those doesn't fit your needs, you can easily define a custom publishing strategy. 
 
 All you need to do is to write a node module, that implements the `publish` method defined below:
 
