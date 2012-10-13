@@ -50,4 +50,4 @@ Apart from the default options, you can specify any other options that are suppo
 
 ### Defining a Custom Publishing Strategy
 
-If you want to follow a different workflow or use some other mechanism to publish your site, you can define your own publishing strategy. Check the section on [[Defining a Custom Publishing Strategy]] to learn how to write one.
+If you want to follow a different workflow or use some other mechanism to publish your site, you can define your own publishing strategy. Check the section on [[Defining a Custom Publishing Strategy|Define a Custom Publishing Strategy]] to learn how to write one.
