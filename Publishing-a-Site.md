@@ -14,7 +14,7 @@ A sample configuration for S3 strategy would look like this:
 				"bucket" : "bucketname",
 				"key" : "key",
 				"secret" : "secret",
-                             "x-amz-acl": "public-read"
+				"x-amz-acl": "public-read"
 			}
 		}
 
