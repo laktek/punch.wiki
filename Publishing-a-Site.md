@@ -13,13 +13,14 @@ A sample configuration for S3 strategy would look like this:
 			"options" : {
 				"bucket" : "bucketname",
 				"key" : "key",
-				"secret" : "secret"
+				"secret" : "secret",
+                                "x-amz-acl": "public-read"
 			}
 		}
 
-Basically, you have to specify a S3 bucket to upload the site and credentials of a user (recommended to create a new user), who got privileges to write to the bucket.
+You have to specify a S3 bucket to upload the site and credentials of a user (recommended to create a new user), who got privileges to write to the bucket.
 
-Since Punch uses [Knox](https://github.com/LearnBoost/knox) to connect with S3, you can specify any other property supported by Knox in the `options`.
+Apart from the required options (bucket, key, secret), you can also specify any [S3 specific options](http://docs.amazonwebservices.com/AmazonS3/latest/API/RESTObjectPUT.html) such as `x-amz-acl`.
 
 ### SFTP Publishing Strategy
 
