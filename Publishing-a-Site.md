@@ -24,7 +24,7 @@ Apart from the required options (bucket, key, secret), you can also specify any 
 
 ### SFTP Publishing Strategy (available as a plugin)
 
-You can use Punch's SFTP publishing plugin](https://github.com/laktek/punch-sftp-publisher) to publish your site to any server with SFTP access.
+You can use [Punch's SFTP publishing plugin](https://github.com/laktek/punch-sftp-publisher) to publish your site to any server with SFTP access.
 
 		"publish"       : {
 			"strategy" : "sftp",
