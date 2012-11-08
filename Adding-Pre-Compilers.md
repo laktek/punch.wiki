@@ -1,7 +1,9 @@
 Punch can pre-compile files written in CoffeeScript and Less. But you can easily add support to any other pre-compiler as well.
 
 Following pre-compilers are already available as plugins:
+
 [Sass](https://github.com/laktek/punch-sass-compiler)
+
 [Stylus](https://github.com/laktek/punch-stylus-compiler)
 
 If you want to write a custom pre-compiler follow these steps:
