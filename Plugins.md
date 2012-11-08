@@ -5,3 +5,4 @@
 ### Pre-Compilers
 
 * [[Stylus | https://github.com/laktek/punch-stylus-compiler]]
+* [[Sass | https://github.com/laktek/punch-sass-compiler]]
