@@ -2,7 +2,7 @@ In this section, you will learn how to add a new templating engine to Punch. Cod
 
 Punch provides a BaseEngine, which we can inherit for our engine implementation.
 
-```javacript
+```javascript
 	var BaseEngine = require("punch").TemplateEngines.Base;
 	var util = require('util');
 
