@@ -10,3 +10,7 @@
 ### Publishers
 
 * [[SFTP | https://github.com/laktek/punch-sftp-publisher]]
+
+### Generator Hooks
+
+* [[Sitemap Generator | https://github.com/laktek/punch-sitemap-generator]]
