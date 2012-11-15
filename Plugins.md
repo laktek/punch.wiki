@@ -18,3 +18,4 @@
 ### Helpers
 
 * [[Current Page Helper | https://github.com/laktek/punch-current-page-helper]]
+* [[Third Party Snippets Helper | https://github.com/laktek/punch-thirdparty-snippets-helper]]
