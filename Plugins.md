@@ -14,3 +14,7 @@
 ### Generator Hooks
 
 * [[Sitemap Generator | https://github.com/laktek/punch-sitemap-generator]]
+
+### Helpers
+
+* [[Current Page Helper | https://github.com/laktek/punch-current-page-helper]]
