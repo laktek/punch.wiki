@@ -1,6 +1,6 @@
 ### Template Engines
 
-* [[Handlebars | https://github.com/laktek/handlebars]]
+* [[Handlebars | https://github.com/laktek/punch-engine-handlebars]]
 
 ### Pre-Compilers
 
