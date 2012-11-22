@@ -5,7 +5,10 @@ Here's how the implementation of a generator hook would look like:
 ```javascript
 	module.exports = {
 
-		run: function(path, complete, callback) {
+		run: function(path, options, callback) {
+                        var modified = options.modified || false;
+		        var finished = options.finished || false;
+
 			// do something	
 
 			return callback();
