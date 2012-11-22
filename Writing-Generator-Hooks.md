@@ -1,4 +1,4 @@
-Generator hooks run after each page is generated (when running `punch generate`). A generator hook should implement a `run` function. Punch calls a generator hook with the request path of the generated file, boolean indiciating whether the generation process is complete and a callback. You have to invoke the callback after hook finishes its execution. 
+Generator hooks run after each page is generated (when running `punch generate`). A generator hook should implement a `run` function. Punch calls a generator hook with the request path of the generated file, options hash containing flags to indicate whether the generated file was modified and generation process is complete. Final argument is a callback function. You have to invoke this callback after hook finishes its execution. 
 
 Here's how the implementation of a generator hook would look like:
 
