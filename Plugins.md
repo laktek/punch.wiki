@@ -2,6 +2,10 @@
 
 * [[Handlebars | https://github.com/laktek/punch-engine-handlebars]]
 
+### Content Handlers
+
+* [[Blog Content Handler | https://github.com/laktek/punch-blog-content-handler]]
+
 ### Pre-Compilers
 
 * [[Stylus | https://github.com/laktek/punch-stylus-compiler]]
