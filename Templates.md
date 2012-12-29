@@ -1,4 +1,4 @@
-All materials, that aids the communication of information, are considered as presentational elements. Layouts that are used to render the content and assets used form the presentation (images, CSS, JS and also LESS, CoffeeScript that compiles to CSS, JS) comes under this definition. Presentational elements must be placed inside the `templates` directory. 
+All materials that aid the communication of information are considered presentational elements. Layouts are used to render the content and the assets used form the presentation (images, CSS, JS and also LESS, CoffeeScript that compiles to CSS, JS) comes under this definition. Presentational elements must be placed inside the `templates` directory. 
 
 ### Layouts
 
