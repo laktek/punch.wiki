@@ -145,4 +145,4 @@ For more details about asset bundles, read the [[Asset Bundles]] section.
 
 ### Writing Custom Helpers
 
-Apart from the default helpers, you can define your own helpers too. Check the section on [[Adding Helpers]] for more details.
+Apart from the default helpers, you can define your own helpers too. Check the section on [[Writing Custom Helpers]] for more details.
