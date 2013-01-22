@@ -54,7 +54,7 @@ You should always specify the same type of assets in a bundle (don't mix JavaScr
 
 There are two special helper tags that you can use in layouts, to call the bundled JavaScript and CSS files.
 
-		{{#javascript_bundle}}/assets/all.css{{/javascript_bundle}}
+		{{#javascript_bundle}}/assets/all.js{{/javascript_bundle}}
 
 Outputs:
 
