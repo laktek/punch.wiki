@@ -4,12 +4,12 @@
 
 * Use `setup` function to set the initial state for a module. For example, check the `setup` function defined in `lib/cache_store.js`:
 
-	```javascript
-		setup: function(config){
-			var self = this;
-			self.outputDir = config.output_dir;
-		}
-	```
+```javascript
+setup: function(config){
+    var self = this;
+    self.outputDir = config.output_dir;
+}
+```
 
 * Always use `self` to refer to the current module. Using `this` as a reference to the module could be confusing, especially when there are nested callbacks.  If you are adding a new function to a module, start by defining the `self`.
 
