@@ -4,16 +4,16 @@ Use this template to implement a custom minifier:
 
 ```javascript
 module.exports = {
-	input_extensions: [".js"],
+    input_extensions: [".js"],
 
-	minify: function(input, callback){
-		var self = this;
-		var output, err;
+    minify: function(input, callback){
+        var self = this;
+        var output, err;
 
-		// call the minifier
+        // call the minifier
 
-		return callback(err, output);
-	}
+        return callback(err, output);
+    }
 }
 ```
 
