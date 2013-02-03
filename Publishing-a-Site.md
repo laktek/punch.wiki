@@ -24,22 +24,7 @@ Apart from the required options (bucket, key, secret), you can also specify any 
 
 ### SFTP Publishing Strategy (available as a plugin)
 
-You can use [Punch's SFTP publishing plugin](https://github.com/laktek/punch-sftp-publisher) to publish your site to any server with SFTP access.
-
-		"publish"       : {
-			"strategy" : "sftp",
-			"options" : {
-				"host" : "hostname",
-				"username" : "sftpuser",
-				"port" : "22",
-				"private_key" : "~/.ssh/id_rsa",
-				"upload_path" : "/var/www/"
-			}
-		}
-
-You must specify server's hostname and your username to login. Files will be uploaded to the remote path specified as `upload_path`.
-
-Apart from the default options, you can specify any other options that are supported by [node-sftp](https://github.com/ajaxorg/node-sftp/blob/master/lib/sftp.js#L29) library.
+You can use [Punch's SFTP publishing plugin](https://github.com/laktek/punch-sftp-publisher) to publish your site to any server with SFTP access. Go through plugin's [README](https://github.com/laktek/punch-sftp-publisher) to learn how to install and use the plugin.
 
 ### Keep in Mind 
 
