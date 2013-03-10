@@ -1,6 +1,7 @@
 ### Template Engines
 
 * [[Handlebars | https://github.com/laktek/punch-engine-handlebars]]
+* [[Jade | https://github.com/laktek/punch-engine-jade]]
 
 ### Content Handlers
 
