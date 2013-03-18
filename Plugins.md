@@ -7,6 +7,10 @@
 
 * [[Blog Content Handler | https://github.com/laktek/punch-blog-content-handler]]
 
+### Content Parsers
+
+* [[HTML Content Parser | https://github.com/sandymac/punch-html-fragment-content-parser]] (by @sandymac)
+
 ### Pre-Compilers
 
 * [[Stylus | https://github.com/laktek/punch-stylus-compiler]]
