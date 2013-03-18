@@ -6,6 +6,7 @@
 ### Content Handlers
 
 * [[Blog Content Handler | https://github.com/laktek/punch-blog-content-handler]]
+* [[CouchDB Content Handler | https://github.com/openwebcraft/punch-couchdb-content-handler]] (by @openwebcraft)
 
 ### Content Parsers
 
@@ -23,6 +24,7 @@
 ### Generator Hooks
 
 * [[Sitemap Generator | https://github.com/laktek/punch-sitemap-generator]]
+* [[RSS Generator | https://github.com/naholyr/punch-rss-generator]] (by @naholyr)
 
 ### Helpers
 
