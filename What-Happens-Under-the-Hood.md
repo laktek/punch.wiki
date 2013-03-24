@@ -25,4 +25,4 @@ Basically, the server forwards clients' requests to renderer and renderer's resp
 
 ### Generator
 
-Generator can be used to prepare a site ahead of time. It also works similar to the server, but it prefetches all available paths and stores the rendered pages in the cache (which is by default a directory). Then you can serve the contents in the cache directory as statc files using any common web server. You can write [[hooks|Writing Generator Hooks]] to run after generating each file.
+Generator can be used to prepare a site ahead of time. It also works similar to the server, but it prefetches all available paths and stores the rendered pages in the cache (which is by default a directory). Then you can serve the contents in the cache directory as static files using any common web server. You can write [[hooks|Writing Generator Hooks]] to run after generating each file.
