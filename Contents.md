@@ -1,4 +1,3 @@
-
 In Punch, content for a page should be defined as a JSON object. These content objects must be saved as `.json` files in the `contents` directory to form the site structure. 
 
 A content object can be composed of standard JSON data types such as strings, numbers, booleans, arrays and objects.
@@ -52,7 +51,7 @@ While, JSON format works great for structured content, it would not be ideal to 
 
 You can move such contents into their own files. These are known as extended contents. All extended contents for a page must be placed in a directory named by the page name preceded with an underscore (eg. `_index`, `_about`). Punch will merge all properties defined in a extended content directory into the regular content object. 
 
-Punch will actually try to parse the extended content files, before merging them into the regular content object. By default, Punch can parse content defined as [Markdown](http://daringfireball.net/projects/markdown/). You can easily [[define parsers|Define Your Own Parsers]] to other content types too.
+Punch will actually try to parse the extended content files, before merging them into the regular content object. By default, Punch can parse content defined as [Markdown](http://daringfireball.net/projects/markdown/). You can easily [[add your own parsers|Adding Content Parsers]] for other content types too.
 
 ### Shared contents
 
