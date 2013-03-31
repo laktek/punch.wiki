@@ -9,4 +9,4 @@ Sites, presentions and other material created with Punch.
 * [[Starbreaker: Science Fantasy by Matthew Graybosch | http://www.starbreakerseries.com ]] (Also uses Punch-Blog)
 * [[CouchBase Documentation | http://doctest.crate.im/]]
 * [[LGC joyas - Handmade Jewelry | http://www.lgcjoyas.com ]]
-* [[Venus.js - by LinkedIn | venusjs.org]]
+* [[Venus.js - by LinkedIn | http://venusjs.org]]
