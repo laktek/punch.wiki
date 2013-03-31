@@ -43,7 +43,7 @@ After fetching content, you must invoke the callback, as shown in the example.
 
 **Note**: [[Response Options]] defines a list of `response_options` you can set. 
 
-For example implementations of custom content parsers, you may take a look at [FavTweets](https://github.com/laktek/favtweets) example and [Simple Markdown Content Handler](https://github.com/laktek/punch-simple-markdown-content-handler).
+For sample implementations of custom content parsers, you may take a look at the custom content handler used in [FavTweets](https://github.com/laktek/favtweets) example and [Simple Markdown Content Handler](https://github.com/laktek/punch-simple-markdown-content-handler).
 
 ### How to use a custom content handler
 
