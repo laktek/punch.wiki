@@ -20,12 +20,12 @@ A custom content handler should implement the following functions:
 	  negotiateContent: function(request_path, content_type, options, callback) {
             // invoke the callback with the content for the given request_path and content type
             var self = this;
-	    var error = null;
-	    var content = {};
-	    var response_options = {};
-	    var last_modified = new Date();
+            var error = null;
+            var content = {};
+            var response_options = {};
+            var last_modified = new Date();
 
-	    return callback(error, content, response_options, last_modified);
+            return callback(error, content, response_options, last_modified);
 	  },
 
 	  getContentPaths: function(request_path, callback) {
