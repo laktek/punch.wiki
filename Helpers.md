@@ -139,7 +139,7 @@ Inserts tags for the given stylesheet bundle.
 
 Inserts tags for the given javascript bundle.
 
-		{{#javascript_bundle}}/assets/all.css{{/javascript_bundle}}
+		{{#javascript_bundle}}/assets/all.js{{/javascript_bundle}}
 
 For more details about asset bundles, read the [[Asset Bundles]] section.
 
