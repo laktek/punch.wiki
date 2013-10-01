@@ -29,7 +29,7 @@ Changes the first letter of the given text to upcase.
 
 Capitalizes each word in the given text. 
 
-		{{#titelize}}hello world{{/titelize}}
+		{{#titleize}}hello world{{/titleize}}
 		"Hello World"
 
 #### trim
