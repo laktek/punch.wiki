@@ -11,5 +11,4 @@ Sites, presentions and other material created with Punch.
 * [[LGC joyas - Handmade Jewelry | http://www.lgcjoyas.com ]]
 * [[Venus.js - by LinkedIn | http://venusjs.org]]
 * [[CoderKungfu.com | http://coderkungfu.com]]
-* [[Nitrous Help Portal | http://help.nitrous.io]]
 * [[mola.io | http://mola.io]] (Also uses Punch-Blog and [[punch-markdown-hightlight | https://github.com/naholyr/punch-markdown-highlight]], see [[sources | https://github.com/smola/smola.github.io/tree/punch]])
