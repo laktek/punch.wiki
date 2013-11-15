@@ -8,6 +8,7 @@
 * [[Blog Content Handler | https://github.com/laktek/punch-blog-content-handler]]
 * [[Simple Markdown Content Handler | https://github.com/laktek/punch-simple-markdown-content-handler]]
 * [[CouchDB Content Handler | https://github.com/openwebcraft/punch-couchdb-content-handler]] (by @openwebcraft)
+* [[Google Spreadsheet Content Handler| https://github.com/bjfish/punch-google-spreadsheet-content-handler]]  (Experimental) 
 
 ### Content Parsers
 
