@@ -40,7 +40,7 @@ Tag and block helpers defines special tags that you can use in the layouts. Prim
 
 Apart from the tag and block helpers, you can pass another object called `response_options`. [[Response Options]] defines a list of `response_options` you can set. 
 
-The following code is from the [SiteHelper]() of [FavTweets] example. See how it sets a cookie using response options.
+The following code is from the [SiteHelper](https://github.com/laktek/favtweets/blob/master/site_helpers.js) of [FavTweets](https://github.com/laktek/favtweets) example. See how it sets a cookie using response options.
 
 ```javascript
 	get: function(basepath, file_extension, request_options, callback) {
