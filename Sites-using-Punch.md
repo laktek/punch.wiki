@@ -13,4 +13,4 @@ Sites, presentions and other material created with Punch.
 * [[CoderKungfu.com | http://coderkungfu.com]]
 * [[mola.io | http://mola.io]] (Also uses Punch-Blog and [[punch-markdown-hightlight | https://github.com/naholyr/punch-markdown-highlight]], see [[sources | https://github.com/smola/smola.github.io/tree/punch]])
 * [[BitBalloon | https://www.bitballoon.com/blog/2013/10/31/continuous-deployment-with-bitballoon-and-travis-ci]] (Also uses Punch-blog, see [[source code | https://github.com/BitBalloon/homepage]])
-* [[Hackerspace.sg | http://hackerspace.sg/]](Hosted on GitHub and auto-updated via webhooks. [[source | https://github.com/hackerspacesg/hackerspace.sg]])
+* [[Hackerspace.sg | http://hackerspace.sg/]] (Hosted on GitHub and auto-updated via webhooks. [[source | https://github.com/hackerspacesg/hackerspace.sg]])
