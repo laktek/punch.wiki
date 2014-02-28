@@ -6,12 +6,12 @@ Here's how the implementation of a generator hook would look like:
 	module.exports = {
 
 		run: function(path, options, callback) {
-                        var modified = options.modified || false;
-		        var finished = options.finished || false;
+                  var modified = options.modified || false;
+		  var finished = options.finished || false;
 
-			// do something	
+		  // do something	
 
-			return callback();
+	          return callback();
 		}
 
 	};
