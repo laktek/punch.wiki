@@ -9,7 +9,7 @@ Here's how the implementation of a generator hook would look like:
                   var modified = options.modified || false;
                   var finished = options.finished || false;
 
-		  // do something	
+                  // do something	
 
 	          return callback();
 		}
