@@ -82,7 +82,7 @@ Gives the first item in the list.
 
 Gives the last item in the list. 
 
-		{{#first}}Peter,John,Andrew{{/first}}
+		{{#last}}Peter,John,Andrew{{/last}}
 		"Andrew"
 
 ****
