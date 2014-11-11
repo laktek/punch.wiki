@@ -54,22 +54,22 @@ You should always specify the same type of assets in a bundle (don't mix JavaScr
 
 There are two special helper tags that you can use in layouts, to call the bundled JavaScript and CSS files.
 
-		{{#javascript_bundle}}/assets/all.js{{/javascript_bundle}}
+		{{#javascript_bundle}}/all.js{{/javascript_bundle}}
 
 Outputs:
 
 ```html
-	<script src="/assets/all-1347328703775.js"></script>
+	<script src="/all-1347328703775.js"></script>
 ```
 
 Similarly,
 
-		{{#stylesheet_bundle}}/assets/all.css{{/stylesheet_bundle}}
+		{{#stylesheet_bundle}}/all.css{{/stylesheet_bundle}}
 
 Outputs:
 
 ```html
-	<link rel="stylesheet" type="text/css" media="screen" href="/assets/all-1347328703775.css">
+	<link rel="stylesheet" type="text/css" media="screen" href="/all-1347328703775.css">
 ```
 
 Bundle helper tags will add a fingerprint (the last-modified date of bundle in Unix time) to the bundle path it outputs. This is useful to bust the caches, if you serve the assets through a content delivery network(CDN).
