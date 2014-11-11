@@ -27,7 +27,7 @@ Apart from explicit asset paths, it's possible to give wildcard paths as follows
 				]
 			}
 
-In the above example, Punch will create a bundle all available CSS files in `templates/assets/css/modules`.
+In the above example, Punch will create a bundle all available CSS files in `templates/css/modules`.
 
 Also, you can define nested bundles. Take a look at the example given below: 
 
