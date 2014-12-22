@@ -4,7 +4,7 @@ Punch is based on Node.js and has to be installed as a <abbr titile="Node Packag
 
 * In the terminal, enter the following command: 
 
- `npm install -g punch`
+ `sudo npm install -g punch`
 
 This should install Punch as a global npm package.
 
