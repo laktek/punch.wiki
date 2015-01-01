@@ -13,6 +13,7 @@
 ### Content Parsers
 
 * [[HTML Content Parser | https://github.com/sandymac/punch-html-fragment-content-parser]] (by @sandymac)
+* [[SVG Content Parser | https://github.com/maniqui/punch-svg-fragment-content-parser]] (by @maniqui)
 
 ### Pre-Compilers
 
