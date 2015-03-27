@@ -12,6 +12,7 @@ A sample configuration for S3 strategy would look like this:
 			"strategy" : "s3", 
 			"options" : {
 				"bucket" : "bucketname",
+				"region" : "regionname",
 				"key" : "key",
 				"secret" : "secret",
 				"x-amz-acl": "public-read"
